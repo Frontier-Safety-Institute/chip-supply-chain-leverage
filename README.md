@@ -1,6 +1,6 @@
 # Chip-supply-chain leverage for AI safety
 
-A project by Andrew, Ayodele and Gideon for the Mangrove Middle Powers hackathon (Track C, Diplomacy). 
+This project originated from our submission to Mangrove's Middle Powers hackathon (Track C, Diplomacy). 
 
 **Question:** which AI-safety asks can the countries that hold chip-supply-chain chokepoints, other than the US and China, credibly attach to their leverage? What should they coordinate on, and what should they avoid?
 
